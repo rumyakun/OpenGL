@@ -1,0 +1,10 @@
+^C:\USERS\ARTIF\DESKTOP\OPENGL\BUILD\CMAKEFILES\5063D70AB7C98E4C390E639797F4AE76\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/artif/Desktop/OpenGL -BC:/Users/artif/Desktop/OpenGL/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Users/artif/Desktop/OpenGL/build/OpenGL_Practice.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

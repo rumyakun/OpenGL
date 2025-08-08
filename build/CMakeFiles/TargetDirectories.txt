@@ -1,0 +1,6 @@
+C:/Users/artif/Desktop/OpenGL/build/CMakeFiles/01_window.dir
+C:/Users/artif/Desktop/OpenGL/build/CMakeFiles/02_triangle.dir
+C:/Users/artif/Desktop/OpenGL/build/CMakeFiles/03_shaders.dir
+C:/Users/artif/Desktop/OpenGL/build/CMakeFiles/04_textures.dir
+C:/Users/artif/Desktop/OpenGL/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/artif/Desktop/OpenGL/build/CMakeFiles/ZERO_CHECK.dir
